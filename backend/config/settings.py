@@ -89,17 +89,14 @@ WSGI_APPLICATION = 'config.wsgi.application'
 # Database
 # https://docs.djangoproject.com/en/4.2/ref/settings/#databases
 
-# MongoDB Configuration with Djongo
+# MongoDB Configuration with Djongo (Atlas Cloud)
 DATABASES = {
     'default': {
         'ENGINE': 'djongo',
-        'NAME': config('MONGO_DB_NAME', default='aarongora_db'),
+        'NAME': config('MONGO_DB_NAME', default='aarongora'),
         'ENFORCE_SCHEMA': False,
         'CLIENT': {
-            'host': config('MONGO_HOST', default='localhost'),
-            'port': int(config('MONGO_PORT', default=27017)),
-            'username': config('MONGO_USER', default=''),
-            'password': config('MONGO_PASSWORD', default=''),
+            'host': f"mongodb+srv://{config('MONGO_USER', default='')}:{config('MONGO_PASSWORD', default='')}@{config('MONGO_HOST', default='localhost')}/aarongora?retryWrites=true&w=majority&appName=aarongora",
         }
     }
 }
