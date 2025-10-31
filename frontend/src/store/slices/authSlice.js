@@ -18,7 +18,7 @@ export const login = createAsyncThunk(
   'auth/login',
   async (userData, thunkAPI) => {
     try {
-      const response = await authService.login(userData.email, userData.password);
+      await authService.login(userData.email, userData.password);
       const profile = await authService.getProfile();
       return profile;
     } catch (error) {
