@@ -48,6 +48,22 @@ A modern, full-stack e-commerce platform with separate panels for Admin, Sellers
 - MongoDB 6.0+
 - Git
 
+## ⚡ Quick Start
+
+### Option 1: Use the Quick Start Script (Recommended)
+```bash
+# Clone the repository
+git clone <your-repo-url>
+cd Aarongora
+
+# Run the quick start script
+chmod +x quickstart.sh
+./quickstart.sh
+```
+
+### Option 2: Manual Setup
+See [SETUP.md](./SETUP.md) for detailed manual installation instructions.
+
 ## 🔧 Installation & Setup
 
 ### Backend Setup
